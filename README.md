@@ -11,10 +11,10 @@
 </div>
  
 ## 💫 About Me
-- 💼 IT Ops Engineer at a multinational automotive company
-- 🎓 IT Architecture student at 1337 (UM6P), part of the 42 Network
-- 🌐 Background in networks and systems administration
-- 🚀 Building my skills in Cloud, DevOps, CI/CD and containers
+- IT Ops Engineer at a multinational automotive company
+- IT Architecture student at 1337 (UM6P), part of the 42 Network
+- Background in networks and systems administration
+- Building my skills in Cloud, DevOps, CI/CD and containers
 
 <br/>
  
