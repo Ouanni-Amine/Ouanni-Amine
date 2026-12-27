@@ -11,11 +11,10 @@
 </div>
  
 ## 💫 About Me
- 
-• IT Architecture Student at **1337 | UM6P**, part of the **42 Network**.<br/>
-• Strong background in cloud infrastructure deployment with a deep understanding of networks and systems architecture.<br/>
-• Solid hands-on experience in DevOps, automation, CI/CD, and containerized environments<br/>
-• Fact: *"Just make it exist first, you can make it good later."*
+- 💼 IT Ops Engineer at a multinational automotive company
+- 🎓 IT Architecture student at 1337 (UM6P), part of the 42 Network
+- 🌐 Background in networks and systems administration
+- 🚀 Building my skills in Cloud, DevOps, CI/CD and containers
 
 <br/>
  
@@ -33,9 +32,12 @@
 
 Tools
 
-<img src="https://skillicons.dev/icons?i=figma,ps,ai,vscode,git,github,linux,docker,aws,azure,vim&perline=13" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github,aws,azure,docker,linux,prometheus,grafana&perline=12" />
 <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Cisco_logo_blue_2016.svg" width="48" alt="Cisco" />
 <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/GNS3_logo.png" width="48" alt="GNS3" />
+<img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/virtualbox.png" width="48" alt="VirtualBox" />
+<img src="https://github.com/homarr-labs/dashboard-icons/blob/main/png/veeam.png" width="48" alt="Veeam" />
+
 
 </div>
  
@@ -45,9 +47,9 @@ Tools
 
 <div align="center">
 
-Languages & Frameworks
+Scripting & Programming
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,cpp,c,python,bash,powershell,nodejs,react&perline=10)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,bash,powershell,python,cpp,c&perline=6)](https://skillicons.dev)
 
 <img src="https://raw.githubusercontent.com/Ouanni-Amine/Assets/main/Readme/Vegeta.gif" width="400" alt="Vegeta" />
 
