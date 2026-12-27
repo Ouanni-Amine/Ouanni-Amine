@@ -2,7 +2,7 @@
  
 # Hi 👋, I'm Amine
  
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Cloud+%26+DevOps+Engineer;Student+%40+1337-UM6P" alt="Headline SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&height=50&lines=IT+Ops+Engineer;IT+Architecture+Student+%40+1337-UM6P;Cloud+%26+DevOps+Enthusiast" alt="IT Ops Engineer | IT Architecture Student at 1337-UM6P | Cloud and DevOps Enthusiast" />
 
 <br/>
  
@@ -12,7 +12,7 @@
  
 ## 💫 About Me
  
-• Cloud & DevOps engineering student at **1337 | UM6P**, part of the **42 Network**.<br/>
+• IT Architecture Student at **1337 | UM6P**, part of the **42 Network**.<br/>
 • Strong background in cloud infrastructure deployment with a deep understanding of networks and systems architecture.<br/>
 • Solid hands-on experience in DevOps, automation, CI/CD, and containerized environments<br/>
 • Fact: *"Just make it exist first, you can make it good later."*
